@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Coffee House</title>
+   <!-- Swiper linking -->
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+   <!-- Linking Font-awesome icons -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <!-- Linking css file -->
+   <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+   
+
+      <!-- Navbar -->
+ <header>
+         <nav class="navbar section-content">
+            <a href="#">
+               <div class="logo">
+                  <div class="logopic"></div>
+                  <h1 class="logotext">Indian Coffee House</h1>
+               </div>
+            </a>
+
+
+
+            <ul class="nav-menu">
+
+               <li>
+                  <button title="Menu Close" id="menu-close" class="menu-option">
+                     <i class="fa-solid fa-square-xmark"></i>
+                  </button>
+               </li>
+
+
+               <li class="nav-items"><a href="#home" class="menu-text">Home</a></li>
+               <li class="nav-items"><a href="#about" class="menu-text">About</a></li>
+                <li class="nav-items"><a href="https://en.wikipedia.org/wiki/College_Street_Coffee_House#History" target="_blank" class="menu-text">History</a></li>
+               <li class="nav-items"><a href="#menu" class="menu-text">Menu</a></li>
+               <li class="nav-items"><a href="#testimonial" class="menu-text">Testimonials</a></li>
+               <li class="nav-items"><a href="#gallery" class="menu-text">Gallery</a></li>
+               <li class="nav-items"><a href="#contact" class="menu-text">Contact</a></li>
+               <li>
+                  <button title="login-page"  class="login">Login/Sign-up</button>
+               </li>
+            </ul>
+
+           
+             
+           
+            <button title="Menu-Open" id="menu-open" class="menu-option" >
+               <i class="fa-solid fa-bars"></i>
+            </button>
+
+
+         </nav>
+ </header>
+
+ <main>
+
+      <!--   Hero Section   -->
+      <section class="hero-section" id="home">
+         <video class="hero-bg-video" src="background-video.mp4" autoplay muted loop playsinline="playsinline" playsinline webkit-playsinline></video>
+         <div class="section-content">
+         <div class="section-content">
+            <div class="hero-details">
+               <h2 class="title">A Cup of Coffee, A Slice of History</h2>
+               <h2 class="subtitle">The Legendary Hub of Kolkata’s Adda Culture</h2>
+               <p class="description">Historic café in College Street, Kolkata, blending coffee, culture, and conversations since 1942 </p>
+
+               <div class="buttons">
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="button order-now">Order Now</a>
+                  <a href="#contact" class="button contact-us">Contact Us</a>
+               </div>
+            </div>
+
+         </div>
+      </section>
+
+      <!-- About Section -->
+
+      <section class="about-section" id="about">
+         <div class="section-content">
+            <div class="about-image-wrapper">
+               <img src="coffeeHouseAbout.jpg" alt="Coffee House Image" class="about-image">
+            </div>
+            <div class="about-details">
+               <h2 class="section-title">About Us</h2>
+               <p class="about-text">
+                  College Street Coffee House or Indian Coffee House is a cafe located opposite the Presidency
+                  University in College Street, the most famous of Indian Coffee House branches in Kolkata.
+                  It has been for a long time a regular hang out and a renowned meeting place (adda) for intellectuals
+                  and students (and ex-students) of the Presidency College, University of Calcutta, and other
+                  institutions in College Street. It has played an important part in Calcutta's (Kolkata) cultural
+                  history and known as the hub of intellectual debates
+               </p>
+               <div class="social-link-list">
+                  <a href="#" class="social-link" aria-label="Follow us on social media">
+                     <i class="fa-brands fa-facebook"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="Follow us on social media">
+                     <i class="fa-brands fa-square-instagram"></i>
+                  </a>
+                  <a href="#" class="social-link" aria-label="Follow us on social media">
+                     <i class="fa-brands fa-youtube"></i>
+                  </a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+    
+
+      <!-- Menu Section -->
+
+      <section class="menu-section" id="menu">
+         <h2 class="section-title" id="menu-title"> Our Menu</h2>
+         <div class="section-content">
+            <div class="menu-list">
+
+               <div class="menu-item">
+                  <img src="menuphoto1.jpg" alt="Hot Beverages" class="menu-image">
+                  <h3 class="menu-item-name">Hot Beverages</h3>
+                  <p class="menu-description">
+                     Warm, comforting drinks brewed
+                     to energize, soothe, or refresh instantly.
+                  </p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto2.jpg" alt="Cold Beverages" class="menu-image">
+                  <h3 class="menu-item-name">Cold Beverages</h3>
+                  <p class="menu-description">
+                     Iced Coffee, Chilled, bold espresso
+                     blended with milk and ice</p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto3.jpg" alt="Chicken items" class="menu-image">
+                  <h3 class="menu-item-name">Chicken Items</h3>
+                  <p class="menu-description">
+                     Tender, juicy chicken cooked with
+                     bold spices and rich flavor</p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto4.jpg" alt="Sandwich" class="menu-image">
+                  <h3 class="menu-item-name">Sandwich</h3>
+                  <p class="menu-description">
+                     Delicious layered meal with bread,
+                     fillings, veggies, and tasty sauces</p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto5.jpg" alt="Egg Item" class="menu-image">
+                  <h3 class="menu-item-name">Egg Item</h3>
+                  <p class="menu-description">
+                     Protein-rich, versatile eggs perfect
+                     for breakfast, baking, or cooking.
+                  </p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto6.jpg" alt="Chinese" class="menu-image">
+                  <h3 class="menu-item-name">Chinese</h3>
+                  <p class="menu-description">
+                     Ancient, flavorful cuisine with
+                     bold spices and rich cultural heritage.
+                  </p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto7.jpg" alt="Mutton" class="menu-image">
+                  <h3 class="menu-item-name">Mutton Items</h3>
+                  <p class="menu-description">
+                     Tender mutton cooked with rich spices,
+                     bursting with bold flavor.
+                  </p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order" target="_blank" class="view-more">View More...</a>
+               </div>
+
+               <div class="menu-item">
+                  <img src="menuphoto8.jpg" alt="dessert" class="menu-image">
+                  <h3 class="menu-item-name">Dessert</h3>
+                  <p class="menu-description">
+                     Sweet, creamy, indulgent treat
+                     that satisfies every craving and delight.
+                  </p>
+                  <a href="https://www.zomato.com/kolkata/indian-coffee-house-since-1958-college-street/order"  target="_blank" class="view-more">View More...</a>
+               </div>
+
+            </div>
+
+         </div>
+      </section>
+
+      <!-- Testimonial-section -->
+   <section class="testimonial-section" id="testimonial">
+         <h2 class="section-title">Testimonials</h2>
+
+      <div class="section-content">
+         <div class="slider-container swiper">
+            <div class="slidder-wrapper">
+                  <ul class="testimonial-list swiper-wrapper">
+
+                     <li class="testimonial  swiper-slide">
+                        <img src="user4.jpeg" alt="user-image" class="user-image">
+                        <h3 class="user-name">Priya Sen</h3>
+                        <i class="feedback">"Vintage charm, affordable menu, and endless stories in every corner."</i>
+                     </li>
+
+                     <li class="testimonial swiper-slide">
+                        <img src="user3.jpg" alt="user-image" class="user-image">
+                        <h3 class="user-name">Arijit Ghosh</h3>
+                        <i class="feedback">"Pocket-friendly, strong coffee, and cutlets that feel like home."</i>
+                     </li>
+
+                     <li class="testimonial swiper-slide">
+                        <img src="user5.jpg" alt="user-image" class="user-image">
+                        <h3 class="user-name">Sharmila Roy</h3>
+                        <i class="feedback">"A rare gem that hasn’t lost its soul in the modern rush."</i>
+                     </li>
+
+                     <li class="testimonial swiper-slide">
+                        <img src="user2.jpg" alt="user-image" class="user-image">
+                        <h3 class="user-name">Rajdeep Chatterjee</h3>
+                        <i class="feedback">"Every corner holds a frame of Kolkata’s living history."</i>
+                     </li>
+
+                     <li class="testimonial swiper-slide">
+                        <img src="user1.jpeg" alt="user-image" class="user-image">
+                        <h3 class="user-name">Shibashis Mondal </h3>
+                        <i class="feedback">"A cultural landmark! The aroma of coffee and debates here is timeless."</i>
+                     </li>
+
+                  </ul>
+
+                  <div class="swiper-pagination"></div>
+                 
+                  <div class="swiper-button-prev swiper-slide-button"></div>
+                  <div class="swiper-button-next swiper-slide-button"></div>
+            </div>
+         </div>
+      </div>
+
+   </section>
+
+      <!-- Gallery Section -->
+
+      <section class="gallery-section" id="gallery">
+         <h2 class="section-title">Gallery</h2>
+         <div class="section-content">
+            <ul class="gallery-list">
+               <li class="gallery-item">
+                  <img src="gallery1.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+               <li class="gallery-item">
+                  <img src="gallery2.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+               <li class="gallery-item">
+                  <img src="gallery3.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+               <li class="gallery-item">
+                  <img src="gallery4.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+               <li class="gallery-item">
+                  <img src="gallery5.png" alt="gallery-image" class="gallery-image">
+               </li>
+               <li class="gallery-item">
+                  <img src="gallery6.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+
+               <li class="gallery-item">
+                  <img src="gallery7.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+
+               <li class="gallery-item">
+                  <img src="gallery8.png" alt="gallery-image" class="gallery-image">
+               </li>
+
+               <li class="gallery-item">
+                  <img src="gallery9.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+
+                  <li class="gallery-item">
+                  <img src="gallery10.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+
+                  <li class="gallery-item">
+                  <img src="gallery11.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+                  <li class="gallery-item">
+                  <img src="gallery12.jpg" alt="gallery-image" class="gallery-image">
+               </li>
+
+            </ul>
+
+         </div>
+      </section>
+
+      <!-- Contact Us Section -->
+
+      <section class="contact-section" id="contact">
+         <h2 class="section-title">Contact Us</h2>
+         <div class="section-content">
+            <ul class="contact-info-list">
+
+               <li class="contact-info" id="address">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <p>Bankim Chatterjee St, College Square West,
+                     College Street, Kolkata, West Bengal - 700073</p>
+               </li>
+
+               <li class="contact-info" id="phone">
+                  <i class="fa-solid fa-phone"></i>
+                  <p>090077 98519</p>
+               </li>
+
+               <li class="contact-info">
+                  <i class="fa-solid fa-envelope"></i>
+                  <p>indiancoffeehouse1958@gmail.com</p>
+               </li>
+
+               <li class="contact-info">
+                  <i class="fa-solid fa-clock"></i>
+                  <p>
+                     <b>Hours :</b>Monday - Sunday (12 pm - 8 pm)
+                  </p>
+               </li>
+
+
+
+               <li class="contact-info">
+                  <i class="fa-solid fa-earth-americas"></i>
+                  <a href="https://indiancoffeehouse.in/" class="official-website">
+                     indiancoffeehouse.in</a>
+               </li>
+
+            </ul>
+
+            <form action="#" method="post" class="contact-form">
+               <input type="text" placeholder="Your Name" class="form-input" required>
+
+               <input type="email" placeholder="Your Email" class="form-input" required>
+
+               <textarea placeholder="Your Message" class="form-input"></textarea>
+
+               <button type="submit" class="submit-button" title="Send Message">Submit</button>
+                
+            </form>
+         </div>
+      </section>
+</main>
+      <!-- Footer section -->
+
+<footer class="footer-section">
+
+         <div class="section-content">
+            <p class="copyright-text"> &copy; 2020 Indian Coffee House</p>
+
+            <div class="social-link-list">
+               <a href="#" class="social-link" aria-label="Follow us on social media">
+                  <i class="fa-brands fa-facebook"></i>
+               </a>
+               <a href="#" class="social-link" aria-label="Follow us on social media">
+                  <i class="fa-brands fa-square-instagram"></i>
+               </a>
+               <a href="#" class="social-link" aria-label="Follow us on social media">
+                  <i class="fa-brands fa-youtube"></i>
+               </a>
+            </div>
+
+            <p class="policy-text">
+               <a href="#" class="policy-link">Privacy Policy </a>
+               <span class="separator">&bull;</span>
+               <a href="#" class="policy-link">Refund Policy </a>
+            </p>
+           <p class="signature policy-link" > Created by Vishal Jati</p>
+         </div>
+
+         
+</footer>
+
+   
+</body>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</html>
